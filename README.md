@@ -59,7 +59,7 @@ A Next.js replacement for Frappe Desk that runs against any Frappe v16 site, ERP
 - Forms, child tables, lists, Kanban, calendar, Gantt, tree and report views, print and PDF, workspaces
 - The real Frappe client-script runtime (`frappe`, `frm`, dialogs, real jQuery for scripts that write into the page)
 - Field-level permissions, workflows, impersonation, and server tracebacks for System Managers
-- 52 end-to-end suites that check each feature against a live Frappe v16 + ERPNext site
+- About 100 end-to-end suites that check each feature against a live Frappe v16 + ERPNext site
 
 `Next.js 16` · `React 19` · `TypeScript` · `Tailwind 4` · `Frappe v16` · `ERPNext` · `Playwright`
 
@@ -118,10 +118,6 @@ A Next.js replacement for Frappe Desk that runs against any Frappe v16 site, ERP
 
 ## GitHub stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashutosh-Neupane&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutosh-Neupane&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top languages" height="165" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Ashutosh-Neupane&hide_border=true" alt="GitHub streak" />
 </p>
